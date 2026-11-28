@@ -1,0 +1,129 @@
+scored days: 04 Oct to 16 Oct (13), 312 forecast origins, 50 cameras in the data, 44 of them with a score (a camera has one only if it reports on a scored bin for which every baseline has a forecast). Error: mean absolute error / camera median, %, mean over cameras, by hour ahead.
+targets on which all the baselines have a forecast (the scored ones): volume 94.1% of the reported bins, speed 92.6%
+
+=== A. What the cameras report (the test): the reported bins on which every baseline has a forecast (the shares above)
+
+volume, 5-minute bins
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           30.5  35.9  41.3  46.3  50.6  54.1
+last week            21.4  21.3  21.3  21.3  21.3  21.3
+pattern (day types)  12.3  12.3  12.3  12.3  12.3  12.4
+
+volume, hourly means
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           28.0  33.9  39.5  44.5  48.9  52.6
+last week            14.7  14.6  14.6  14.6  14.7  14.7
+pattern (day types)   8.2   8.3   8.3   8.3   8.3   8.3
+
+speed, 5-minute bins, the 39 cameras with usable speed that have a score
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           15.1  19.4  23.9  28.2  32.2  35.8
+last week            15.2  15.2  15.2  15.2  15.2  15.2
+pattern (day types)  12.1  12.1  12.1  12.1  12.1  12.1
+weekly curve         11.9  11.9  11.9  11.9  11.9  11.9
+
+speed, hourly means, the 39 cameras with usable speed that have a score
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           12.4  17.1  21.9  26.3  30.4  34.2
+last week             9.7   9.7   9.7   9.7   9.7   9.6
+pattern (day types)   8.1   8.0   8.0   8.0   8.0   8.0
+weekly curve          8.1   8.1   8.1   8.1   8.1   8.1
+
+speed, hourly means, the 5 D11 cameras that have a score
+                       1 h    2 h    3 h    4 h    5 h    6 h
+last value           103.6  110.6  113.7  123.0  131.8  134.7
+last week             52.5   51.4   51.4   51.8   54.4   53.7
+pattern (day types)   41.5   40.8   40.7   40.6   43.4   42.4
+
+=== B. The underlying traffic: clean bins only
+
+volume, hourly means
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           13.6  22.6  31.1  38.9  45.3  50.5
+last week            11.1  11.1  11.1  11.1  11.1  11.2
+pattern (day types)   8.9   8.9   8.8   8.8   8.8   8.8
+
+volume, hourly means, low episodes (D14) left out
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           13.6  22.7  31.1  38.9  45.4  50.6
+last week            11.0  11.0  11.0  11.0  11.0  11.0
+pattern (day types)   8.7   8.6   8.6   8.6   8.6   8.6
+
+speed, hourly means
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           12.4  17.1  21.9  26.3  30.4  34.1
+last week             9.7   9.7   9.7   9.7   9.6   9.6
+pattern (day types)   8.0   8.0   8.0   8.0   8.0   8.0
+weekly curve          8.1   8.1   8.1   8.1   8.1   8.1
+
+=== C. By camera family: what the cameras report, hourly means
+
+volume, cameras with the dropout
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           54.5  55.3  56.5  57.6  58.3  59.9
+last week            23.4  23.3  23.3  23.4  23.4  23.4
+pattern (day types)   9.1   9.2   9.2   9.2   9.3   9.4
+
+speed, usable cameras with the dropout
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           15.7  17.8  19.7  21.6  23.2  24.3
+last week             9.4   9.3   9.3   9.2   9.2   9.2
+pattern (day types)   7.6   7.5   7.5   7.5   7.4   7.4
+weekly curve          7.4   7.3   7.3   7.3   7.3   7.3
+
+volume, cameras without
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           12.9  21.7  29.7  37.1  43.5  48.4
+last week             9.7   9.7   9.7   9.7   9.7   9.7
+pattern (day types)   7.7   7.7   7.7   7.7   7.7   7.7
+
+speed, usable cameras without
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           10.4  16.7  23.2  29.3  35.0  40.4
+last week             9.9   9.9   9.9   9.9   9.9   9.9
+pattern (day types)   8.3   8.3   8.4   8.4   8.4   8.4
+weekly curve          8.5   8.5   8.5   8.5   8.5   8.6
+
+=== D. Network level (D24): error as % of the index
+
+volume index, 5-minute bins
+                      1 h   2 h   3 h   4 h   5 h   6 h
+last value           10.2  22.9  35.7  47.7  58.7  66.5
+last week             5.9   5.9   5.9   5.9   6.0   6.0
+pattern (day types)   4.8   4.8   4.8   4.8   4.9   4.9
+
+volume index, hourly means
+                     1 h   2 h   3 h   4 h   5 h   6 h
+last value           9.1  21.8  34.5  46.1  57.1  65.1
+last week            4.2   4.2   4.2   4.3   4.3   4.3
+pattern (day types)  3.3   3.4   3.4   3.4   3.5   3.5
+
+speed index, hourly means
+                     1 h  2 h   3 h   4 h   5 h   6 h
+last value           4.3  8.4  12.8  17.0  20.8  24.5
+last week            4.4  4.4   4.4   4.4   4.3   4.3
+pattern (day types)  3.4  3.4   3.4   3.4   3.4   3.4
+weekly curve         3.6  3.6   3.6   3.6   3.6   3.6
+
+=== E. How small a difference can the bench see? Day-by-day difference between two forecasters,
+    hourly means of what the cameras report: mean over the scored days and its standard error (points)
+  volume: last week minus pattern (day types): 1 h +6.28 ± 1.15  3 h +6.21 ± 1.16  6 h +6.24 ± 1.16
+  speed: last week minus pattern (day types): 1 h +1.69 ± 0.46  3 h +1.67 ± 0.45  6 h +1.61 ± 0.43
+  speed: pattern (day types) minus weekly curve: 1 h -0.06 ± 0.28  3 h -0.03 ± 0.28  6 h -0.03 ± 0.28
+    the same for the network level:
+  volume index: last week minus pattern (day types): 1 h +0.88 ± 0.60  3 h +0.83 ± 0.55  6 h +0.80 ± 0.51
+  speed index: last week minus pattern (day types): 1 h +0.99 ± 0.48  3 h +0.97 ± 0.49  6 h +0.94 ± 0.49
+  speed index: pattern (day types) minus weekly curve: 1 h -0.32 ± 0.45  3 h -0.26 ± 0.42  6 h -0.25 ± 0.37
+
+=== F. First six scored days (4-9 Oct) against the last seven (10-16 Oct): the pattern, hourly means,
+    what the cameras report, mean over the days of the day's score
+  volume: 4-9 Oct 1 h 8.4  3 h 8.5  6 h 8.3   10-16 Oct 1 h 8.1  3 h 8.0  6 h 8.0
+    by day (3 h): 04: 12.0  05: 10.0  06: 8.3  07: 6.4  08: 6.8  09: 7.2  10: 10.3  11: 7.5  12: 6.6  13: 6.5  14: 6.6  15: 8.1  16: 10.5
+  speed: 4-9 Oct 1 h 8.1  3 h 8.2  6 h 8.0   10-16 Oct 1 h 8.2  3 h 8.1  6 h 7.9
+    by day (3 h): 04: 10.7  05: 7.7  06: 7.7  07: 7.3  08: 7.9  09: 7.8  10: 11.2  11: 8.4  12: 8.0  13: 7.5  14: 6.9  15: 7.2  16: 7.6
+
+=== G. Is the dropout forecast right? Dropout cameras, the pattern's forecast of what they report:
+    share of the true dropout bins (hindsight mask) forecast as dropout bins, and the error in those bins
+    1 h: 99.7%, 2.5%   2 h: 99.2%, 3.0%   3 h: 98.8%, 3.6%   4 h: 98.3%, 4.1%   5 h: 97.8%, 4.6%   6 h: 97.3%, 5.1%
+    six hours ahead, by day: 05: 47%  06: 100%  07: 100%  08: 100%  09: 100%  10: 100%  11: 100%  12: 100%  13: 100%  14: 100%  15: 94%  16: 100%
+    other reported bins of these cameras forecast as dropout bins: 0.00%

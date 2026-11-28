@@ -1,0 +1,40 @@
+hidden-camera test, speed, 5-minute bins, 04 Oct to 16 Oct. Error: mean absolute error / camera median, %; mean over cameras (median over cameras in brackets).
+cameras within 30 m of a leg that has a route past them not ending at them: 27 of 50
+
+=== the camera alone hidden
+  where the leg baseline has a value (all methods on the same bins): 20 cameras, 66606 bins
+    leg baseline                         52.3  (42.3)
+    leg baseline, no D11 ends            52.3  (42.3)
+    own pattern                          11.9  (11.6)
+    pattern x route ends, in full        18.0  (12.5)
+    pattern x route ends, weighted       12.8  (11.8)
+    pattern x family, in full            12.2  (11.4)
+    pattern x family, weighted           11.8  (11.3)
+    pattern x all cameras, in full       12.0  (11.3)
+    pattern x all cameras, weighted      11.8  (11.4)
+  all cameras with usable speed (methods that need no route): 43 cameras, 140862 bins
+    own pattern                          12.7  (10.4)
+    pattern x family, in full            12.9  (10.8)
+    pattern x family, weighted           12.6  (10.4)
+    pattern x all cameras, in full       12.8  (10.9)
+    pattern x all cameras, weighted      12.6  (10.5)
+    weights used (share of the others' level carried over; first and last scored day with one): route ends 0.47 -> 0.21  family 0.80 -> 0.72  all cameras 0.94 -> 0.84
+
+=== its whole site hidden
+  where the leg baseline has a value (all methods on the same bins): 9 cameras, 20297 bins
+    leg baseline                         43.6  (39.4)
+    leg baseline, no D11 ends            43.6  (39.4)
+    own pattern                          12.1  (10.4)
+    pattern x route ends, in full        12.9  (10.2)
+    pattern x route ends, weighted       11.9  (10.2)
+    pattern x family, in full            12.5  (10.7)
+    pattern x family, weighted           12.0  (10.2)
+    pattern x all cameras, in full       12.3  (10.5)
+    pattern x all cameras, weighted      12.0  (10.1)
+  all cameras with usable speed (methods that need no route): 43 cameras, 140862 bins
+    own pattern                          12.7  (10.4)
+    pattern x family, in full            13.0  (10.9)
+    pattern x family, weighted           12.5  (10.3)
+    pattern x all cameras, in full       12.9  (10.9)
+    pattern x all cameras, weighted      12.6  (10.4)
+    weights used (share of the others' level carried over; first and last scored day with one): route ends 0.52 -> 0.37  family 0.47 -> 0.56  all cameras 0.78 -> 0.74

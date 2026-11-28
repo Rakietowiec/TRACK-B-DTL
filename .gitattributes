@@ -1,0 +1,8 @@
+# Keep line endings as LF in the working copy, on Windows (GitHub Desktop) and in WSL alike,
+# so the same files don't show as changed depending on which side touched them.
+* text=auto eol=lf
+*.parquet binary
+*.zip binary
+*.gz binary
+*.png binary
+*.pdf binary

@@ -1,0 +1,203 @@
+scored days 04 Oct to 16 Oct, forecasts at every full hour (312). Hourly means of what the cameras report; error = mean absolute error / camera median, %.
+
+
+########## volume
+cameras: 50 in the group; 2 report nothing on the scored days (CAM-143, CAM-144); 4 have fewer than 72 scored hours (CAM-170 34, CAM-172 34, CAM-174 34, CAM-175 34) and are shown apart; 44 in the tables below (median 310 scored hours).
+
+=== 1. All five on the same targets (76435 camera-hours, 44 cameras; 96% of the model's targets on these cameras)
+
+mean over cameras
+                  1 h   2 h   3 h   4 h   5 h   6 h
+last value, raw  28.0  33.9  39.5  44.6  48.9  52.6
+last value       12.4  20.6  28.1  35.0  40.8  45.6
+last week, raw   14.5  14.5  14.6  14.6  14.6  14.6
+pattern           8.1   8.1   8.1   8.1   8.2   8.2
+model             6.5   7.4   7.8   7.9   8.0   8.1
+
+median camera
+                  1 h   2 h   3 h   4 h   5 h   6 h
+last value, raw  14.3  25.0  34.7  44.0  49.8  51.7
+last value        9.5  17.7  25.3  32.1  37.5  41.4
+last week, raw   13.1  13.1  13.1  13.1  13.1  13.1
+pattern           5.9   6.0   6.0   6.0   6.0   6.0
+model             4.6   5.5   5.7   5.9   5.9   6.0
+
+all targets pooled
+                  1 h   2 h   3 h   4 h   5 h   6 h
+last value, raw  26.9  33.0  38.6  43.7  48.2  51.7
+last value       12.0  20.2  27.6  34.4  40.2  44.8
+last week, raw   14.1  14.1  14.1  14.1  14.1  14.1
+pattern           7.8   7.8   7.9   7.9   7.9   8.0
+model             6.2   7.1   7.5   7.6   7.7   7.8
+
+=== 2. The model against the pattern on all the model's targets (44 cameras)
+
+pattern and model
+                 1 h  2 h  3 h  4 h  5 h  6 h
+pattern, mean    8.2  8.2  8.2  8.2  8.3  8.3
+model, mean      6.5  7.5  7.8  8.0  8.1  8.1
+pattern, median  6.0  6.0  6.0  6.0  6.1  6.2
+model, median    4.8  5.5  5.8  5.9  6.0  6.1
+pattern, pooled  8.1  8.1  8.1  8.1  8.1  8.2
+model, pooled    6.4  7.4  7.7  7.8  7.9  8.0
+
+the 4 cameras with few scored hours, mean over them
+          1 h   2 h   3 h   4 h   5 h   6 h
+pattern  19.1  20.1  21.2  22.8  24.7  26.4
+model    12.1  16.1  18.6  20.9  23.3  24.9
+
+  3 hours ahead, pattern -> model. Easiest cameras: CAM-185 3.1->3.0  CAM-090 3.0->3.0  CAM-227 3.7->3.7  CAM-154 3.9->3.8  CAM-001 4.4->4.2
+  hardest: CAM-226 14.2->14.4  CAM-125 17.4->15.6  CAM-150 24.1->21.8  CAM-080 26.4->26.4  CAM-127 27.8->27.3
+  the model is better than the pattern by 0.1+ points on 23 of 44 cameras, worse on 5
+
+=== 3. Breakdowns (model against pattern, mean over cameras)
+
+by time of day and day of week of the hour forecast
+                   1 h   2 h   3 h   4 h   5 h   6 h
+00-06 h: pattern   5.0   4.8   4.7   4.6   4.6   4.6
+00-06 h: model     3.4   4.2   4.4   4.5   4.5   4.5
+06-12 h: pattern   9.3   9.3   9.3   9.3   9.3   9.3
+06-12 h: model     7.9   9.0   9.1   9.2   9.2   9.2
+12-18 h: pattern  10.1  10.1  10.1  10.1  10.1  10.1
+12-18 h: model     8.0   8.9   9.4   9.6   9.8   9.9
+18-24 h: pattern   8.3   8.5   8.7   8.8   8.9   9.0
+18-24 h: model     6.6   7.8   8.2   8.5   8.6   8.7
+Mon-Fri: pattern   7.6   7.6   7.7   7.7   7.8   7.8
+Mon-Fri: model     6.1   7.0   7.3   7.5   7.5   7.6
+Sat-Sun: pattern  10.2  10.1  10.0   9.9  10.0  10.0
+Sat-Sun: model     7.7   9.1   9.7   9.8   9.9  10.0
+
+by camera family
+                                        1 h  2 h  3 h  4 h  5 h  6 h
+cameras with the dropout (16): pattern  8.9  9.0  9.0  9.1  9.2  9.3
+cameras with the dropout (16): model    6.8  8.0  8.5  8.7  8.8  9.0
+cameras without (28): pattern           7.7  7.7  7.7  7.7  7.7  7.8
+cameras without (28): model             6.3  7.2  7.4  7.5  7.6  7.7
+
+=== 4. Last week against the pattern, where the dropout does not decide it
+
+mean over cameras
+                                             1 h  2 h  3 h   4 h   5 h   6 h
+cameras without the dropout: last week, raw  9.7  9.7  9.7   9.7   9.7   9.7
+cameras without the dropout: pattern         7.7  7.7  7.7   7.8   7.8   7.8
+13-16 Oct, the same cameras: last week, raw  9.8  9.9  9.9  10.0  10.1  10.2
+13-16 Oct, the same cameras: pattern         7.8  7.8  7.9   8.0   8.0   8.1
+
+=== 5. The dropout factor: first rule (median over all history) against the last three days (model.dropout_factor)
+
+pattern, cameras with the dropout, mean over cameras
+                 1 h  2 h  3 h  4 h  5 h  6 h
+first rule       9.0  9.1  9.1  9.2  9.2  9.3
+last three days  8.9  9.0  9.0  9.1  9.2  9.3
+
+the same on 4-5 Oct
+                  1 h   2 h   3 h   4 h   5 h   6 h
+first rule       14.5  14.8  15.0  15.2  15.5  15.8
+last three days  14.1  14.4  14.6  14.9  15.3  15.7
+
+
+########## speed, cameras with usable speed (D11)
+cameras: 44 in the group; 1 report nothing on the scored days (CAM-143); 4 have fewer than 72 scored hours (CAM-170 34, CAM-172 33, CAM-174 34, CAM-175 34) and are shown apart; 39 in the tables below (median 310 scored hours).
+
+=== 1. All five on the same targets (67097 camera-hours, 39 cameras; 96% of the model's targets on these cameras)
+
+mean over cameras
+                  1 h   2 h   3 h   4 h   5 h   6 h
+last value, raw  12.4  17.1  21.9  26.3  30.4  34.2
+last value       12.4  17.1  21.9  26.3  30.4  34.2
+last week, raw    9.7   9.7   9.7   9.7   9.7   9.6
+pattern           8.1   8.0   8.0   8.0   8.0   8.0
+model             5.8   6.6   6.9   7.1   7.1   7.2
+
+median camera
+                  1 h   2 h   3 h   4 h   5 h   6 h
+last value, raw  11.4  16.3  21.2  25.2  30.8  33.4
+last value       11.4  16.3  21.2  25.2  30.8  33.4
+last week, raw    7.6   7.4   7.4   7.4   7.4   7.4
+pattern           6.7   6.7   6.7   6.7   6.7   6.7
+model             5.2   5.7   5.8   6.0   6.0   5.9
+
+all targets pooled
+                  1 h   2 h   3 h   4 h   5 h   6 h
+last value, raw  12.0  16.8  21.7  26.2  30.4  34.3
+last value       12.0  16.8  21.7  26.2  30.4  34.3
+last week, raw    9.6   9.6   9.6   9.6   9.6   9.6
+pattern           8.0   8.0   8.0   8.0   8.0   8.0
+model             5.7   6.5   6.8   7.0   7.1   7.1
+
+=== 2. The model against the pattern on all the model's targets (39 cameras)
+
+pattern and model
+                               1 h  2 h  3 h  4 h  5 h  6 h
+pattern, mean                  8.0  8.0  8.1  8.1  8.1  8.1
+model, mean                    5.8  6.6  6.9  7.1  7.2  7.3
+pattern, median                6.6  6.6  6.6  6.6  6.6  6.6
+model, median                  5.2  5.7  5.9  5.9  6.0  5.9
+pattern, pooled                8.0  8.0  8.0  8.0  8.0  8.1
+model, pooled                  5.7  6.5  6.9  7.1  7.2  7.2
+pattern, mean without CAM-125  6.8  6.8  6.8  6.8  6.8  6.8
+model, mean without CAM-125    5.6  6.3  6.4  6.5  6.6  6.6
+
+the 4 cameras with few scored hours, mean over them
+          1 h   2 h   3 h   4 h   5 h   6 h
+pattern  10.4  10.4  10.4  10.4  10.4  10.4
+model     9.8   9.5  10.2  10.6  10.7  10.6
+
+  3 hours ahead, pattern -> model. Easiest cameras: CAM-185 3.2->3.2  CAM-154 3.3->3.2  CAM-016 4.0->3.8  CAM-165 4.2->4.2  CAM-151 4.4->4.3
+  hardest: CAM-194 9.7->9.4  CAM-002 10.4->10.1  CAM-027 10.7->10.8  CAM-127 11.9->12.3  CAM-125 56.3->26.8
+  the model is better than the pattern by 0.1+ points on 26 of 39 cameras, worse on 4
+
+=== 3. Breakdowns (model against pattern, mean over cameras)
+
+by time of day and day of week of the hour forecast
+                   1 h   2 h   3 h   4 h   5 h   6 h
+00-06 h: pattern   8.9   8.9   9.0   9.1   9.1   9.2
+00-06 h: model     6.1   6.9   7.4   7.8   8.0   8.1
+06-12 h: pattern   8.2   8.2   8.2   8.2   8.2   8.2
+06-12 h: model     6.2   7.2   7.3   7.4   7.4   7.4
+12-18 h: pattern   7.8   7.8   7.8   7.8   7.8   7.8
+12-18 h: model     5.4   6.2   6.6   6.9   7.0   7.1
+18-24 h: pattern   7.2   7.2   7.2   7.2   7.2   7.2
+18-24 h: model     5.5   6.1   6.3   6.4   6.5   6.5
+Mon-Fri: pattern   7.4   7.4   7.4   7.5   7.5   7.5
+Mon-Fri: model     5.5   6.2   6.5   6.6   6.7   6.8
+Sat-Sun: pattern  10.0  10.1  10.2  10.2  10.2  10.3
+Sat-Sun: model     6.8   8.0   8.5   8.8   9.0   9.1
+
+by camera family
+                                        1 h  2 h  3 h  4 h  5 h  6 h
+cameras with the dropout (15): pattern  7.6  7.6  7.7  7.7  7.7  7.7
+cameras with the dropout (15): model    6.3  6.9  7.1  7.2  7.2  7.3
+cameras without (24): pattern           8.3  8.3  8.3  8.3  8.3  8.3
+cameras without (24): model             5.5  6.4  6.8  7.1  7.2  7.3
+
+=== 4. Last week against the pattern, where the dropout does not decide it
+
+mean over cameras
+                                             1 h  2 h  3 h  4 h  5 h  6 h
+cameras without the dropout: last week, raw  9.9  9.9  9.9  9.9  9.9  9.9
+cameras without the dropout: pattern         8.3  8.3  8.3  8.4  8.4  8.4
+13-16 Oct, the same cameras: last week, raw  8.7  8.6  8.6  8.6  8.6  8.5
+13-16 Oct, the same cameras: pattern         7.7  7.7  7.7  7.7  7.7  7.6
+
+
+########## network level (D24): error as % of the index, hourly means. The table: every method on the cameras where all
+of them have a forecast. 'model alone': the index forecast.py writes, over all the cameras where the model has one.
+
+volume index
+            1 h   2 h   3 h   4 h   5 h   6 h
+last value  9.1  21.8  34.5  46.1  57.1  65.1
+last week   4.2   4.2   4.2   4.3   4.3   4.3
+pattern     3.3   3.4   3.4   3.4   3.5   3.5
+model       2.7   3.2   3.4   3.4   3.5   3.5
+model alone  1 h 2.6  2 h 3.1  3 h 3.2  4 h 3.2  5 h 3.2  6 h 3.2
+  model minus pattern, day by day: 1 h -0.83 ± 0.27  2 h -0.30 ± 0.15  3 h -0.12 ± 0.10  4 h -0.07 ± 0.09  5 h -0.07 ± 0.07  6 h -0.04 ± 0.06
+
+speed index
+            1 h  2 h   3 h   4 h   5 h   6 h
+last value  4.3  8.4  12.8  17.0  20.8  24.5
+last week   4.4  4.4   4.4   4.4   4.3   4.3
+pattern     3.4  3.4   3.4   3.4   3.4   3.4
+model       2.2  2.7   2.9   3.1   3.2   3.2
+model alone  1 h 2.1  2 h 2.6  3 h 2.8  4 h 3.0  5 h 3.1  6 h 3.1
+  model minus pattern, day by day: 1 h -1.17 ± 0.19  2 h -0.67 ± 0.14  3 h -0.43 ± 0.15  4 h -0.26 ± 0.12  5 h -0.14 ± 0.11  6 h -0.11 ± 0.10

@@ -1,0 +1,7 @@
+# Install inside a virtual environment:  pip install -r requirements.txt
+# Tested with pandas 3.0.5 and numpy 2.5.3 (Python 3.13). More libraries get added here as we decide to use them.
+numpy>=2.0
+pandas>=2.2
+pyarrow>=15
+scipy>=1.11        # road distances (Step 1.4); optimisation later
+scikit-learn>=1.4  # Step 4 on: robust and pulled regression fits, boosted trees as the outside check

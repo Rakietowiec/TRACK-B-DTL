@@ -1,0 +1,25 @@
+# The data pack must not be redistributed: keep it and anything computed from it out of git
+data/
+DTL_phase2_data/
+*.zip
+*.parquet
+*.geojson
+*.pkl
+cache/
+out/
+leg_cameras.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+reproduced/

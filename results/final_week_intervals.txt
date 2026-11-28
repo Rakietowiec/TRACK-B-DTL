@@ -1,0 +1,64 @@
+scored days: 17 Oct to 23 Oct, 168 origins. 80% intervals for what the cameras report.
+coverage in % (target 80); width and interval score in % of the camera's median; mean over cameras, by hour ahead.
+
+=== volume, hourly means, the 48 cameras that report on the scored days
+  one for all                  coverage  68.2  65.2  63.5  62.7  62.7  62.8   width  17.0  20.2  21.5  22.2  22.6  22.8   score  45.9  61.5  67.9  70.6  72.0  73.1   cameras' coverage, 10th-90th percentile: 38-85
+  per camera                   coverage  69.0  65.8  64.0  63.6  63.5  63.8   width  21.4  26.1  27.9  28.6  29.3  29.7   score  42.5  56.6  62.8  65.6  67.1  67.8   cameras' coverage, 10th-90th percentile: 53-73
+  per camera and time of day   coverage  67.8  63.6  61.2  61.6  60.9  61.4   width  20.1  23.7  25.3  25.9  26.3  26.5   score  41.3  54.9  61.4  64.1  65.6  66.6   cameras' coverage, 10th-90th percentile: 51-72
+  normal                       coverage  72.2  68.2  66.2  66.1  65.9  65.9   width  22.6  26.5  28.2  29.2  29.9  30.3   score  41.2  53.7  59.9  62.8  64.6  65.8   cameras' coverage, 10th-90th percentile: 55-76
+  + conformal, all cameras     coverage  75.2  73.4  71.7  71.5  71.9  71.7   width  23.5  29.0  31.6  32.6  33.3  33.6   score  40.8  53.8  59.8  62.1  63.5  64.5   cameras' coverage, 10th-90th percentile: 58-82
+  + conformal, per camera      coverage  74.8  71.9  70.9  70.8  70.7  70.5   width  24.3  29.9  32.6  33.5  34.2  34.5   score  41.1  54.0  60.2  62.7  64.3  65.2   cameras' coverage, 10th-90th percentile: 61-81
+  + conformal, per camera, each end coverage  74.0  70.5  69.2  68.4  68.2  68.1   width  24.3  29.9  32.9  34.1  34.6  35.1   score  41.6  55.3  62.4  65.8  67.6  68.6   cameras' coverage, 10th-90th percentile: 59-79
+
+=== volume, 5-minute bins, the 48 cameras that report on the scored days
+  one for all                  coverage  73.6  71.0  69.8  69.3  69.2  69.1   width  30.1  32.4  33.5  34.1  34.5  34.8   score  67.6  78.1  83.4  85.8  87.1  87.9   cameras' coverage, 10th-90th percentile: 45-91
+  per camera                   coverage  73.3  70.7  69.4  69.0  69.0  69.0   width  37.4  40.4  41.9  42.5  43.0  43.3   score  59.9  70.0  75.3  77.6  78.8  79.6   cameras' coverage, 10th-90th percentile: 62-77
+  per camera and time of day   coverage  73.1  70.0  68.6  68.1  68.1  68.0   width  33.8  36.5  37.8  38.3  38.7  39.0   score  57.8  68.0  73.3  75.6  77.0  77.8   cameras' coverage, 10th-90th percentile: 60-76
+  normal                       coverage  77.2  73.9  72.5  72.1  72.0  71.9   width  38.1  40.8  42.3  43.0  43.6  43.9   score  58.2  67.8  72.8  75.2  76.6  77.5   cameras' coverage, 10th-90th percentile: 63-81
+  + conformal, all cameras     coverage  76.9  75.3  74.6  74.4  74.4  74.4   width  36.5  40.6  42.8  43.7  44.3  44.7   score  57.6  67.4  72.5  74.7  76.0  76.8   cameras' coverage, 10th-90th percentile: 64-83
+  + conformal, per camera      coverage  76.8  75.3  74.7  74.6  74.6  74.6   width  36.8  41.3  43.6  44.7  45.3  45.8   score  57.6  67.4  72.5  74.7  76.0  76.7   cameras' coverage, 10th-90th percentile: 67-81
+  + conformal, per camera, each end coverage  76.3  74.5  73.4  73.0  73.1  73.0   width  37.1  41.8  44.2  45.3  46.0  46.4   score  58.4  69.0  74.9  77.6  79.2  80.2   cameras' coverage, 10th-90th percentile: 67-80
+
+=== speed, hourly means, the 43 cameras with usable speed that report on the scored days
+  one for all                  coverage  75.7  72.2  71.0  70.0  69.5  69.1   width  18.7  21.7  23.1  23.6  24.0  24.1   score  36.9  47.3  53.2  56.8  59.0  60.3   cameras' coverage, 10th-90th percentile: 53-89
+  per camera                   coverage  72.7  68.8  67.0  65.4  64.2  64.2   width  18.2  21.4  22.5  23.2  23.5  23.6   score  36.0  46.2  51.9  55.7  57.9  59.3   cameras' coverage, 10th-90th percentile: 53-78
+  per camera and time of day   coverage  70.6  66.9  64.7  63.4  62.8  62.7   width  17.5  20.1  21.2  21.7  21.9  22.0   score  35.7  45.5  51.1  54.6  56.4  57.6   cameras' coverage, 10th-90th percentile: 51-74
+  normal                       coverage  76.3  71.9  69.5  68.2  67.6  67.3   width  20.1  22.7  23.8  24.3  24.6  24.7   score  35.0  44.2  49.7  52.9  54.8  56.0   cameras' coverage, 10th-90th percentile: 58-81
+  + conformal, all cameras     coverage  76.7  74.5  73.1  72.1  71.6  71.2   width  20.2  23.9  25.8  26.7  27.0  27.2   score  35.2  44.4  49.6  52.7  54.5  55.5   cameras' coverage, 10th-90th percentile: 60-83
+  + conformal, per camera      coverage  75.6  73.3  72.0  71.0  70.7  70.2   width  20.2  24.1  26.3  27.3  27.5  27.8   score  35.3  44.5  49.5  52.5  54.2  55.2   cameras' coverage, 10th-90th percentile: 62-79
+  + conformal, per camera, each end coverage  74.6  72.3  70.7  70.1  68.8  68.0   width  19.9  23.8  26.0  26.9  27.1  27.3   score  35.7  45.2  50.5  53.8  55.8  57.1   cameras' coverage, 10th-90th percentile: 61-79
+
+=== speed, 5-minute bins, the 43 cameras with usable speed that report on the scored days
+  one for all                  coverage  79.6  77.4  76.4  75.8  75.5  75.2   width  36.8  38.9  39.8  40.2  40.4  40.5   score  67.4  73.9  78.1  80.4  81.7  82.4   cameras' coverage, 10th-90th percentile: 57-91
+  per camera                   coverage  75.5  73.1  71.6  70.7  70.3  69.9   width  34.3  36.2  36.9  37.4  37.7  37.7   score  62.5  69.3  73.8  76.4  77.8  78.6   cameras' coverage, 10th-90th percentile: 61-78
+  per camera and time of day   coverage  75.0  72.5  71.1  70.2  69.8  69.4   width  33.9  35.5  36.1  36.5  36.7  36.7   score  60.6  67.1  71.3  73.6  75.0  75.7   cameras' coverage, 10th-90th percentile: 61-78
+  normal                       coverage  80.6  78.2  76.5  75.7  75.3  75.0   width  39.7  41.2  41.8  42.1  42.2  42.3   score  60.7  66.7  70.5  72.7  74.0  74.7   cameras' coverage, 10th-90th percentile: 69-84
+  + conformal, all cameras     coverage  78.3  76.9  75.9  75.2  74.8  74.5   width  36.5  39.0  40.2  40.8  41.1  41.1   score  60.3  66.5  70.5  72.6  73.9  74.5   cameras' coverage, 10th-90th percentile: 66-82
+  + conformal, per camera      coverage  78.3  76.9  75.8  75.2  74.9  74.6   width  37.3  40.0  41.2  41.8  42.1  42.1   score  60.2  66.3  70.2  72.3  73.6  74.3   cameras' coverage, 10th-90th percentile: 69-81
+  + conformal, per camera, each end coverage  78.1  76.5  75.2  74.5  74.1  73.7   width  37.3  39.8  41.1  41.8  42.0  41.9   score  60.4  66.8  70.9  73.2  74.5  75.2   cameras' coverage, 10th-90th percentile: 69-81
+
+=== Where does coverage go wrong? Hourly means, coverage in %
+  volume, one for all: 00-06 h: 59%  06-12 h: 61%  12-18 h: 70%  18-24 h: 69% | dropout cameras: 59%  others: 69%
+      by day (17 to 23 Oct): 70 59 63 58 60 65 80   readings below the interval 17.1%, above 17.9% (10% each if the ends are right)
+  volume, per camera and time of day: 00-06 h: 57%  06-12 h: 59%  12-18 h: 69%  18-24 h: 66% | dropout cameras: 61%  others: 64%
+      by day (17 to 23 Oct): 67 57 59 55 57 63 83   readings below the interval 18.1%, above 19.1% (10% each if the ends are right)
+  volume, + conformal, per camera: 00-06 h: 62%  06-12 h: 68%  12-18 h: 81%  18-24 h: 76% | dropout cameras: 70%  others: 73%
+      by day (17 to 23 Oct): 71 60 66 67 70 77 93   readings below the interval 13.3%, above 14.9% (10% each if the ends are right)
+  volume, + conformal, per camera, each end: 00-06 h: 61%  06-12 h: 67%  12-18 h: 78%  18-24 h: 74% | dropout cameras: 69%  others: 71%
+      by day (17 to 23 Oct): 70 60 62 63 69 76 92   readings below the interval 15.6%, above 14.3% (10% each if the ends are right)
+  speed, one for all: 00-06 h: 67%  06-12 h: 69%  12-18 h: 76%  18-24 h: 70% | dropout cameras: 72%  others: 69%
+      by day (17 to 23 Oct): 77 70 66 68 60 68 84   readings below the interval 13.0%, above 16.6% (10% each if the ends are right)
+  speed, per camera and time of day: 00-06 h: 64%  06-12 h: 60%  12-18 h: 68%  18-24 h: 66% | dropout cameras: 65%  others: 64%
+      by day (17 to 23 Oct): 71 64 59 61 54 63 83   readings below the interval 16.1%, above 19.3% (10% each if the ends are right)
+  speed, + conformal, per camera: 00-06 h: 72%  06-12 h: 67%  12-18 h: 76%  18-24 h: 73% | dropout cameras: 73%  others: 71%
+      by day (17 to 23 Oct): 75 66 62 69 64 75 93   readings below the interval 12.9%, above 15.3% (10% each if the ends are right)
+  speed, + conformal, per camera, each end: 00-06 h: 69%  06-12 h: 66%  12-18 h: 75%  18-24 h: 71% | dropout cameras: 71%  others: 70%
+      by day (17 to 23 Oct): 73 66 59 69 64 72 91   readings below the interval 13.8%, above 15.8% (10% each if the ends are right)
+  volume, 5-minute bins, per camera and time of day: bins forecast as dropout bins 65%, other bins 70%
+  speed of the 5 D11 cameras that report on the scored days, hourly means, per camera and time of day: coverage 76 76 76 76 76 76   width 135 135 135 135 136 136
+
+=== Network level (D24): 80% interval for the index, from the index's own residuals of the fit. Coverage %, width as % of the index
+  volume index, hourly means: coverage 54 54 52 51 52 50   width 8.4 10.7 11.9 12.3 12.5 12.6
+  volume index, 5-minute bins: coverage 60 57 57 56 56 56   width 13.9 15.6 16.5 16.8 17.0 17.0
+  speed index, hourly means: coverage 63 60 56 57 56 56   width 6.6 8.5 9.3 10.1 10.5 10.8
+  speed index, 5-minute bins: coverage 69 63 60 59 58 58   width 9.6 11.1 12.0 12.7 13.0 13.3

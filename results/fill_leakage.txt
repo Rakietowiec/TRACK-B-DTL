@@ -1,0 +1,21 @@
+test days 07 Oct to 16 Oct; estimate from both sides of the gap; error = mean absolute error / camera median, %, pooled over the hidden 5-minute bins
+
+########## volume
+1. the hidden readings in the patterns of the other days (every 12th hour of the test days)
+   1 h hidden, 27 stretches, 12125 bins: pattern with the hidden readings 10.38%, rebuilt without them 10.38%
+   6 h hidden, 26 stretches, 70167 bins: pattern with the hidden readings 11.21%, rebuilt without them 11.21%
+  24 h hidden, 27 stretches, 290400 bins: pattern with the hidden readings 11.73%, rebuilt without them 11.73%
+2. weights and interval ends fitted with or without the test days in the patterns and the cleaning (all stretches)
+   1 h hidden: as in step5_gaps.py 10.29%, intervals cover 80.8%;   fitted on a table that stops on 06 Oct 10.29%, intervals cover 81.7%
+   6 h hidden: as in step5_gaps.py 11.33%, intervals cover 80.6%;   fitted on a table that stops on 06 Oct 11.33%, intervals cover 82.0%
+  24 h hidden: as in step5_gaps.py 11.73%, intervals cover 79.4%;   fitted on a table that stops on 06 Oct 11.73%, intervals cover 81.7%
+
+########## speed
+1. the hidden readings in the patterns of the other days (every 12th hour of the test days)
+   1 h hidden, 27 stretches, 12255 bins: pattern with the hidden readings 9.13%, rebuilt without them 9.13%
+   6 h hidden, 26 stretches, 70524 bins: pattern with the hidden readings 10.37%, rebuilt without them 10.37%
+  24 h hidden, 27 stretches, 292004 bins: pattern with the hidden readings 11.05%, rebuilt without them 11.05%
+2. weights and interval ends fitted with or without the test days in the patterns and the cleaning (all stretches)
+   1 h hidden: as in step5_gaps.py 9.54%, intervals cover 77.2%;   fitted on a table that stops on 06 Oct 9.54%, intervals cover 77.8%
+   6 h hidden: as in step5_gaps.py 10.31%, intervals cover 77.1%;   fitted on a table that stops on 06 Oct 10.40%, intervals cover 78.4%
+  24 h hidden: as in step5_gaps.py 11.07%, intervals cover 75.2%;   fitted on a table that stops on 06 Oct 11.11%, intervals cover 78.5%

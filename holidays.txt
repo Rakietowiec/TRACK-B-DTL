@@ -1,0 +1,13 @@
+# Public holidays, one date per line (YYYY-MM-DD); anything after the date is a comment. A
+# holiday is forecast with the weekend pattern and is left out when the patterns are fitted
+# (D13). Add the holidays of any later days before forecasting them.
+#
+# The list holds the holidays that are compulsory for central government offices everywhere in
+# India (DoPT list for 2026, O.M. F.No.12/2/2023-JCA of 3 July 2025). State holidays (for example
+# the days around Dussehra and Diwali) differ from state to state and are not in it: which state
+# the city is in is not known.
+2026-10-02  Mahatma Gandhi's Birthday
+2026-10-20  Dussehra
+2026-11-08  Diwali (a Sunday)
+2026-11-24  Guru Nanak's Birthday
+2026-12-25  Christmas Day
